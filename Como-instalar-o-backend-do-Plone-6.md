@@ -1,13 +1,15 @@
 Welcome to the Tutorial-Instala-o-Plone6 wiki!
 
-### 1. **Instale as dependências**
+Caso esteja com dificuldade em instalar o Plone 6 (backend) segue um passo a passo bem simples: 
+
+1. Instale as dependências
    Primeiramente, instale as dependências necessárias:
    ```bash
    sudo apt update
    sudo apt install python3-dev build-essential libssl-dev libxml2-dev libxslt1-dev zlib1g-dev libjpeg-dev libreadline-dev libbz2-dev libsqlite3-dev libffi-dev libyaml-dev python3-venv
    ```
 
-### 2. **Crie um ambiente virtual Python**
+2. Crie um ambiente virtual Python
    Crie um ambiente virtual para isolar a instalação do Plone:
    ```bash
    python3 -m venv plone_env
@@ -18,13 +20,13 @@ Welcome to the Tutorial-Instala-o-Plone6 wiki!
    source plone_env/bin/activate
    ```
 
-### 3. **Instale o Plone usando `pip`**
+3. Instale o Plone usando `pip`
    Com o ambiente virtual ativado, use o `pip` para instalar o Plone:
    ```bash
    pip install Plone
    ```
 
-### 4. **Crie um site Plone**
+4. Crie um site Plone
    Depois que o Plone estiver instalado, você pode criar um novo site Plone usando o comando:
    ```bash
    mkwsgiinstance -d myplone
