@@ -44,7 +44,5 @@ Caso esteja com dificuldade em instalar o Plone 6 (backend) segue um passo a pas
 
    O Plone agora deve estar acessível em `http://localhost:8080`.
 
-### 5. **Configuração adicional**
+5. Configuração adicional
    Para configurar o Plone e adicionar um site Plone, acesse `http://localhost:8080` no navegador e siga as instruções.
-
-Se preferir usar o instalador unificado, podemos tentar outra abordagem, como verificar versões anteriores do instalador ou baixar diretamente do site oficial do Plone. Me avise como deseja prosseguir!
